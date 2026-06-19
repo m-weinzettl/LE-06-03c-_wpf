@@ -1,0 +1,22 @@
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\bin\Debug\net10.0-windows\LE 06-03wpf.exe
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\bin\Debug\net10.0-windows\LE 06-03wpf.deps.json
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\bin\Debug\net10.0-windows\LE 06-03wpf.runtimeconfig.json
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\bin\Debug\net10.0-windows\LE 06-03wpf.dll
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\bin\Debug\net10.0-windows\LE 06-03wpf.pdb
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\WindowLogin.baml
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\WindowLogin.g.cs
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\LE 06-03wpf_MarkupCompile.cache
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\LE 06-03wpf_MarkupCompile.lref
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\LE 06-03wpf.g.resources
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\LE 06-03wpf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\LE 06-03wpf.AssemblyInfoInputs.cache
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\LE 06-03wpf.AssemblyInfo.cs
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\LE 06-03wpf.csproj.CoreCompileInputs.cache
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\LE 06-03wpf.dll
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\refint\LE 06-03wpf.dll
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\LE 06-03wpf.pdb
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\LE 06-03wpf.genruntimeconfig.cache
+C:\Users\054057\RiderProjects\LE 06-03wpf\LE 06-03wpf\obj\Debug\net10.0-windows\ref\LE 06-03wpf.dll

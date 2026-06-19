@@ -1,0 +1,50 @@
+﻿<Window x:Class="LE_06_03wpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LE_06_03wpf"
+        mc:Ignorable="d"
+        Title="Rechnungsverwaltung" Height="450" Width="500">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="130"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Content="Kundenname" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+        <TextBox x:Name="TxtBoxCustomerName" Text="{Binding CustomerName}" Grid.Row="0" Grid.Column="1" Height="23" VerticalAlignment="Center" Margin="0,5"/>
+
+        <Label Content="Kundennummer" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+        <TextBox x:Name="TxtBoxCustomerNumber" Text="{Binding CustomerNumber}" Grid.Row="1" Grid.Column="1" Height="23" VerticalAlignment="Center" Margin="0,5"/>
+
+        <Label Content="Beschreibung" Grid.Row="3" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+        <TextBox x:Name="TxtBoxItemDescription" Text="{Binding ItemName}" Grid.Row="3" Grid.Column="1" Height="23" VerticalAlignment="Center" Margin="0,5"/>
+
+        <Label Content="Anzahl" Grid.Row="4" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+        <TextBox x:Name="TxtBoxQuantity" Text="{Binding Quantity}" Grid.Row="4" Grid.Column="1" Height="23" VerticalAlignment="Center" Margin="0,5"/>
+
+        <Label Content="Preis pro Stück" Grid.Row="5" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+        <TextBox x:Name="TxtBoxPricePerUnit" Text="{Binding PricePerUnit}" Grid.Row="5" Grid.Column="1" Height="23" VerticalAlignment="Center" Margin="0,5"/>
+
+        <StackPanel Grid.Row="7" Grid.Column="1" Orientation="Horizontal" Margin="0,15,0,5">
+            <Button x:Name="BtnCalculate" Content="Berechnen" Width="130" Height="30" Margin="0,0,10,0" Click="BtnCalculate_Click"/>
+            <Button x:Name="BtnSaveInvoice" Content="Speichern" Width="130" Height="30" Click="BtnSaveInvoice_Click"/>
+        </StackPanel>
+
+        <Label x:Name="LabelTotalResult" Content="{Binding TotalResult}" Grid.Row="8" Grid.Column="1"
+               FontWeight="Bold" FontSize="13" Margin="0,10,0,0"/>
+    </Grid>
+</Window>
